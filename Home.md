@@ -50,4 +50,4 @@ Further information can be accessed through current pages:
 - [Project management](https://github.com/orgs/swe574-spring23/projects/1/views/1)
 - [Requirements](https://github.com/swe574-spring23/SWE574/wiki/Requirements)
 - [Mockup](https://github.com/swe574-spring23/SWE574/wiki/)
-
+- [Developer Handbook](https://github.com/swe574-spring23/SWE574/wiki/Developer-Handbook)
