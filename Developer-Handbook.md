@@ -7,6 +7,10 @@ Developer handbook is a resource to find detailed information about our developm
 ### Newcomers:
 * Creating a pull request
 
+### Github:
+* Commit style
+* Branches
+
 ### Front-end:
 
 ### Back-end:
