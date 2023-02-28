@@ -10,7 +10,7 @@ Our project aims to develop a web-based application that will help users to stor
 * [Sehmuz](https://github.com/sehmuzc)
 * [Semih Ozkan](https://github.com/sozkan4)
 * [Cemre Kut](https://github.com/cemrekut)
-* [Eralp](https://github.com/eralp85)
+* [Mumtaz Eralp Unver](https://github.com/eralp85)
 * [Sahin Kapan](https://github.com/SahinKapan)
 * [Emre Fisek](https://github.com/efisek)
 * [Ceyda Duzgec](https://github.com/ceydaduzgec)
