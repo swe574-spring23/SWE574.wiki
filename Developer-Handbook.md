@@ -8,8 +8,12 @@ Developer handbook is a resource to find detailed information about our developm
 * Creating a pull request
 
 ### Github:
-* Commit style
+* Commit message
+* Developing a new feature
 * Branches
+* Labels
+* Milestones
+* Project
 
 ### Front-end:
 
