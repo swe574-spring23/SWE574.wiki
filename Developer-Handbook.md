@@ -18,7 +18,7 @@ Developer handbook is a resource to find detailed information about our developm
 ### Front-end:
 
 ### Back-end:
-* Coding Style Guide
+* [Coding style guide](https://github.com/swe574-spring23/SWE574/backhand-handbook/coding-style-guide.md)
 * Useful resources for newcomers
 
 ### DevOps:
