@@ -1,4 +1,4 @@
-**Class Notes for 27 Feb 23:**
+# Class Notes on 27 Feb 23:
 
 - The posts will have links, titles, descriptions and an optional image.
 - A post can be linked to more than one space.
@@ -23,7 +23,7 @@ annotations.
 - Spaces should policy page and user should be required to read it when joining to space.
 
 
-Questions:
+## Questions:
 - Annotation part?
 - Link is exactly the same or just domain?
 - Where to check if the link is same, space or whole database?
@@ -34,5 +34,28 @@ Questions:
 - Who will decide on which badges we will have?
 - Can we use Azure?
 
+# Meeting Notes on 2 March 2023:
 
+Time: 18.00 - 19.00
 
+Attendees: Semih, Cemre, Ceyda, Maria, Eralp, Şehmuz, Emre, Şahin
+
+## DISCUSSED:
+- We will be divide into 2 groups of for mockups:
+Semih, Cemre, Ceyda, Maria
+1. User space area
+2. User space management (Members, Moderators)
+3. Moderator Actions ( Management inspect remove content, Warn disruptive people)
+
+Eralp, Şehmuz, Şahin
+1. User badges
+2. Annotate posts
+3. Recommendations ( User, space, post)
+4. Search posts and spaces according to posts, spaces, tags and annotations 
+
+- We will be using [Eralp's repo](https://github.com/eralp85/SWE-573.01).
+- We will meet at 12.00 on Thursdays each week.
+- We will take a look at the Reddit for communities and badges.
+- We will use Balsamic for mock-ups.
+- We will use PostgreSQL but we will discuss this again next week.
+- We will look at other repos for reference: https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-1
