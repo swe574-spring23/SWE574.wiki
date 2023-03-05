@@ -30,14 +30,19 @@ When a user access their profile page, they will be able to see below;
 
 ## Search 
 
-Users will be able to search according to posts, spaces, tags, and annotations.
-The system will be recommending posts on the posts list. The system shall also be able to recommend spaces.
+> **Search Functionality:** The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
+This feature will enable users to quickly find the post or space they need.
+
+> **Post Recommendations:** The system shall have the capability to recommend relevant posts to users. This feature will help users discover new content and will end up the system become more engaging.
+
+> **Space Recommendations:** In addition to post recommendations, the system shall also recommend relevant spaces to users based on their user profiles.
+This feature will help users find communities of people with similar interests.
 
 ![image](https://user-images.githubusercontent.com/96684213/222963619-1afa0168-e79e-4d6f-bef3-95991fbf1bc9.png)
 
 ## Friends
 
-The system will be able to recommend friend users.
+> **Friends Recommendations:** The system shall be able to recommend similar profiles to users so that they may become contacts and follow their posts.
 
 ![Friend Recommendations](https://github.com/sehmuzc/SoftwareDevelopmentPractice/blob/main/images/Friend%20Recommendations.png?raw=true)
 
