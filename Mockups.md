@@ -1,5 +1,15 @@
 Below are the mockups for the term project.
 
+## Annotations
+
+Users will be able to highlight or annotate a word, a sentence, or a paragraph. 
+
+( More explanation will be provided)
+
+
+![image](https://user-images.githubusercontent.com/96684213/222981265-dd13d1b1-1e40-4715-8bca-4df82bdb053e.png)
+
+
 ## Spaces
 
 Space section shows the spaces allocated for specific topic or interest. 
