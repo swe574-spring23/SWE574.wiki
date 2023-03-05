@@ -20,10 +20,11 @@ When a user access their profile page, they will be able to see below;
 
 
 Users will be able to search according to posts, spaces, tags, and annotations.
-The system will be recommending posts on the posts list.
-![Search and Recommendations](https://github.com/sehmuzc/SoftwareDevelopmentPractice/blob/main/images/Search%20and%20Recommendations.png?raw=true)
+The system will be recommending posts on the posts list. The system shall also be able to recommend spaces.
+
+![image](https://user-images.githubusercontent.com/96684213/222963619-1afa0168-e79e-4d6f-bef3-95991fbf1bc9.png)
 
 The system will be able to recommend friend users.
+
 ![Friend Recommendations](https://github.com/sehmuzc/SoftwareDevelopmentPractice/blob/main/images/Friend%20Recommendations.png?raw=true)
 
-The system shall also be able to recommend spaces.
