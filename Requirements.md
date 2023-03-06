@@ -27,13 +27,21 @@ Annotations = Interactive communication feature that enables sharing, commenting
 ### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
 • Users shall be able to highlight a text.
+
 • Users shall be able to annotate a text.
+
 • Users shall be able to make comment on another users' annotation.
+
 • Users shall be able to share annotations.
+
 • Users shall be able to edit annotations they create.
+
 • Users shall be able to delete annotations they create.
+
 • Users shall be able to edit comments under annotations they create.
+
 • Users shall be able to delete comments under annotations they create.
+
 
 ### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
