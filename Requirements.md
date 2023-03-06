@@ -12,17 +12,17 @@
 
 ## Glossary and Terminology
 
-User = User describes people who have registered the website with their valid e-mail and username.
+**User = ** User describes people who have registered the website with their valid e-mail and username.
 
-Post = Post describes the the content that users shares in the system.
+**Post =** Post describes the the content that users shares in the system.
 
-Content= Content describes the social media information that users have find in their daily social media journey.
+**Content=** Content describes the social media information that users have find in their daily social media journey.
 
-Accomplishments= Tasks or duties that a user shall undertake.
+**Accomplishments=** Tasks or duties that a user shall undertake.
 
-Badges= Indicator of accomplishments.
+**Badges=** Indicator of accomplishments.
 
-Annotations = Interactive communication feature that enables sharing, commenting, etc.
+**Annotations=** Interactive communication feature that enables sharing, commenting, etc.
 
 ## Draft Requirements
 
