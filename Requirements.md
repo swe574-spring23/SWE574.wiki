@@ -1,11 +1,42 @@
-## Table of Content:
+#Table of Content:
 
-1- Glossary
+1- Glossary and Terminology
 
-2- Requirements
+2- Draft Requirements
 
 3- Elicitation Questions
 
 4- Scenerios
 
 ***
+
+## Glossary and Terminology
+
+User = User describes people who have registered the website with their valid e-mail and username.
+
+Post = Post describes the the content that users shares in the system.
+
+Content= Content describes the social media information that users have find in their daily social media journey.
+
+Badges= Like is a gesture that indicates users in the system enjoyed the social media content that a specific user shared.
+
+Annotations = Interactive communication feature that enables sharing, commenting, etc.
+
+## Draft Requirements
+
+### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
+
+• Users shall be able to highlight a text.
+• Users shall be able to annotate a text.
+• Users shall be able to make comment on another users' annotation.
+• Users shall be able to share annotations.
+• Users shall be able to edit annotations they create.
+• Users shall be able to delete annotations they create.
+• Users shall be able to edit comments under annotations they create.
+• Users shall be able to delete comments under annotations they create.
+
+### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
+
+### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
+
+### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
