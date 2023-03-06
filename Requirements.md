@@ -6,7 +6,7 @@
 
 3- Elicitation Questions
 
-4- Scenerios
+4- Scenarios
 
 ***
 
@@ -14,7 +14,7 @@
 
 **User =** User describes people who have registered the website with their valid e-mail and username.
 
-**Post =** Post describes the the content that users shares in the system.
+**Post =** Post describes the content that users shares in the system.
 
 **Content=** Content describes the social media information that users have find in their daily social media journey.
 
@@ -23,6 +23,8 @@
 **Badges=** Indicator of accomplishments.
 
 **Annotations=** Interactive communication feature that enables sharing, commenting, etc.
+
+**Space=** Where users create and/or attends communities gathered around a specific topic and share/view posts.
 
 ## Draft Requirements
 
