@@ -10,6 +10,7 @@
 
 ***
 
+
 ## Glossary and Terminology
 
 **User =** User describes people who have registered the website with their valid e-mail and username.
@@ -27,6 +28,7 @@
 **Space=** Where users create and/or attends communities gathered around a specific topic and share/view posts.
 
 ## Draft Requirements
+## Functional Requirements
 
 ### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
@@ -72,3 +74,4 @@
 
 ### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
+## Non-Functional Requirements
