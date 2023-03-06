@@ -12,7 +12,7 @@
 
 ## Glossary and Terminology
 
-**User = ** User describes people who have registered the website with their valid e-mail and username.
+**User =** User describes people who have registered the website with their valid e-mail and username.
 
 **Post =** Post describes the the content that users shares in the system.
 
