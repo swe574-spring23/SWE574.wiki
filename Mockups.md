@@ -7,7 +7,9 @@ Users will be able to highlight or annotate a word, a sentence, or a paragraph.
 
 **Annotation** provides making comments, express their opinions interactively. 
 
-Via annotation, people relate to each other and share information.  Old systems provided public or limited usage of annotations. In short users can engage in content, engage with other users and discover things.  
+> Via annotation, people relate to each other and share information.  Old systems provided public or limited usage of annotations. 
+
+> Users can engage in content, engage with other users and discover things.  
 
 
 ![image](https://user-images.githubusercontent.com/96684213/222981265-dd13d1b1-1e40-4715-8bca-4df82bdb053e.png)
