@@ -18,7 +18,9 @@ Post = Post describes the the content that users shares in the system.
 
 Content= Content describes the social media information that users have find in their daily social media journey.
 
-Badges= Like is a gesture that indicates users in the system enjoyed the social media content that a specific user shared.
+Accomplishments= Tasks or duties that a user shall undertake.
+
+Badges= Indicator of accomplishments.
 
 Annotations = Interactive communication feature that enables sharing, commenting, etc.
 
@@ -45,6 +47,18 @@ Annotations = Interactive communication feature that enables sharing, commenting
 
 ### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
+• Users shall be able to create a Space.
+
+• Users shall be able to join a Space.
+
+• Users shall be able to share a post on a space.
+
+
 ### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
+• Users shall be able to get recommendations.
+
+• Users shall be able to get a badge based on predefined accomplishments. 
+
 ### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
+
