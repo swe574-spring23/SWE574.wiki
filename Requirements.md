@@ -55,6 +55,14 @@
 
 • Users shall be able to share a post on a space.
 
+* Users shall be able to see top rated, newest posts in space.
+
+* Users shall be able to see his/her posts shared in space.
+
+* Admins can create space policies.
+
+* Users must accept space policy during application.
+
 
 ### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
