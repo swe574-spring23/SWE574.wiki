@@ -65,6 +65,28 @@
 
 * Users must accept space policy during application.
 
+* Users should be able to leave spaces.
+
+* Spaces should have a name and description.
+
+* Spaces should have a list of moderators who can manage the space and its members.
+
+* Spaces should have a list of members who have joined the space.
+
+* Spaces should have a list of posts made by members.
+
+* Spaces should have a list of recommended posts based on the interests of the members.
+
+* Spaces should have a list of recommended members based on their interests and activity.
+
+* Users should be able to view a list of spaces they have joined.
+
+* Users should be able to view a list of recommended spaces based on their interests and activity.
+
+* Users should be able to search for spaces by keywords.
+
+* Users should be able to view a list of spaces ordered by popularity or activity.
+
 
 ### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
