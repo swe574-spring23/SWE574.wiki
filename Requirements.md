@@ -99,6 +99,22 @@
 
 • Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
+### Space Admin Requirements
+
+• Admins should be able to remove posts that violate the space policy requirements.
+
+• Admins should be able to remove members who violate the space policy requirements.
+
+• Admins should be able to warn users who repeatedly violate the space policy requirements.
+
+• Admins should be able to promote members to admin status.
+
+• Admins should be able to change the space name and description.
+
+• Admins should be able to change the recommended posts and members for the space.
+
+• Admins should be able to send notifications to all members of the space.
+
 
 ### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
