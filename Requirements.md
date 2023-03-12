@@ -87,6 +87,18 @@
 
 • Users should be able to view a list of spaces ordered by popularity or activity.
 
+### Space Policy Requirements
+
+• Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
+
+• Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
+
+• Members must be able to report inappropriate content or behavior within a space.
+
+• Spaces that violate the policy requirements may be removed or disabled.
+
+• Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
+
 
 ### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
