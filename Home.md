@@ -3,7 +3,21 @@ Welcome to the GitHub Wiki homepage for our semester project for SWE 574 class o
 
 
 ## Project Description
-Our project aims to develop a web-based application that will help users to store their interested links more efficiently while making it easy for them to create communities around them. The application will have a user-friendly interface and will allow users to create, view, and edit posts that includes these links. 
+Our project aims to develop a web-based application that will help users to store their interested links more efficiently while making it easy for them to create communities around them. The application will have a user-friendly interface and will allow users to create, view, and edit posts that includes these links. The project goal is to achieve below steps:
+
+
+
+- Implement a bookmarking feature that enables users to easily save links they are interested in.
+- Allow users to create spaces where they can share their saved links with others.
+- Ability to follow other users and see their saved links.
+- Integrate a rating system that allows users to rate the links they save.
+- Implement a search feature that allows users to easily search for saved links.
+- Provide a recommendation system that suggests links based on the user's interests.
+- Allow users to categorize and tag their saved links for easier organization.
+- Implement a comment system that allows users to discuss the links they've saved.
+- Integrate social media sharing buttons to allow users to share links on various social media platforms.
+- Implement an annotation feature that allows users to add notes and comments to the links they save and highlight the desired texts.
+
 
 ## Team Members
 * [Maria Asif](https://github.com/MariaAsif135)
