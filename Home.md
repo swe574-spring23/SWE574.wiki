@@ -7,7 +7,7 @@ Our project aims to develop a web-based application that will help users to stor
 
 
 
-- Implement a bookmarking feature that enables users to easily save links they are interested in.
+- Implement a post creation feature that enables users to easily save links with description and files they are interested in.
 - Allow users to create spaces where they can share their saved links with others.
 - Ability to follow other users and see their saved links.
 - Integrate a rating system that allows users to rate the links they save.
