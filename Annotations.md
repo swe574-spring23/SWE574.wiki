@@ -53,7 +53,7 @@ The Web Annotation Data Model is defined using the following basic principles:
 
 The following principles describe additional distinctions regarding the exact nature of Target and Body:
 
--The Target or Body resource may be more specific than the entity identified by the resource's [IRI](https://www.w3.org/TR/annotation-model/#dfn-iri) alone.
+The Target or Body resource may be more specific than the entity identified by the resource's [IRI](https://www.w3.org/TR/annotation-model/#dfn-iri) alone.
 
 In particular,
 
