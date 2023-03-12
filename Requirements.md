@@ -61,11 +61,24 @@
 
 • Users shall be able to see his/her posts shared in space.
 
-• Admins can create space policies.
+• Users should be able to view a list of spaces they have joined.
+
+• Users should be able to view a list of recommended spaces based on their interests and activity.
+
+• Users should be able to search for spaces by keywords.
+
+• Users should be able to view a list of spaces ordered by popularity or activity.
 
 • Users must accept space policy during application.
 
+• Users should be able to view their own space membership status and roles (i.e. member or moderator).
+
 • Users should be able to leave spaces.
+
+• Users should be able to report inappropriate content or behavior within a space to moderators.
+
+
+### Space Policy Requirements
 
 • Spaces should have a name and description.
 
@@ -79,16 +92,6 @@
 
 • Spaces should have a list of recommended members based on their interests and activity.
 
-• Users should be able to view a list of spaces they have joined.
-
-• Users should be able to view a list of recommended spaces based on their interests and activity.
-
-• Users should be able to search for spaces by keywords.
-
-• Users should be able to view a list of spaces ordered by popularity or activity.
-
-### Space Policy Requirements
-
 • Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
 
 • Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
@@ -100,6 +103,8 @@
 • Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
 ### Space Admin Requirements
+
+• Admins can create space policies.
 
 • Admins should be able to remove posts that violate the space policy requirements.
 
