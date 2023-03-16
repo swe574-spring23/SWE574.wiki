@@ -135,7 +135,7 @@
 
 • The system shall also recommend relevant spaces to users based on their user profiles.
 
-# Non-Functional Requirements
+## Non-Functional Requirements
 ### Usability & Performance
 1.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
 2.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
