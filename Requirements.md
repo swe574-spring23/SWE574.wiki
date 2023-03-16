@@ -129,11 +129,11 @@
 
 ### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
-•Search Functionality: The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
+• The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
-•Post Recommendations: The system shall have the capability to recommend relevant posts to users.
+• The system shall have the capability to recommend relevant posts to users.
 
-•Space Recommendations: In addition to post recommendations, the system shall also recommend relevant spaces to users based on their user profiles.
+• The system shall also recommend relevant spaces to users based on their user profiles.
 
 # Non-Functional Requirements
 ### Usability & Performance
