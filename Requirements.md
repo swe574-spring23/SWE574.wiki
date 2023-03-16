@@ -27,7 +27,6 @@
 
 **Space=** Where users create and/or attends communities gathered around a specific topic and share/view posts.
 
-## Draft Requirements
 ## Functional Requirements
 
 ### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
