@@ -104,6 +104,7 @@
 ### Space Admin Requirements
 
 • Admins can create space policies.
+
 • The admin should have a good understanding of the application's architecture, including the various components, modules, and dependencies.
 
 • The admin should be familiar with the codebase of the application and be able to read and understand the code to identify the root cause of any issues.
@@ -140,7 +141,7 @@
 
 • Admins should be able to send notifications to all members of the space.
 
-The admin should provide users with education and training on fraud prevention best practices, such as password management, phishing prevention, and social engineering awareness
+• The admin should provide users with education and training on fraud prevention best practices, such as password management, phishing prevention, and social engineering awareness
 
 • The admin should monitor compliance with relevant laws and regulations related to fraud prevention
 
