@@ -113,28 +113,49 @@
 • Admins should be able to remove posts that violate the space policy requirements.
 
 • Admins should be able to remove members who violate the space policy requirements.
+
 • The admin should be an active listener and pay attention to the user's concerns to provide an appropriate solution.
+
 • Admins should be able to warn users who repeatedly violate the space policy requirements.
 
 • The admin should have a thorough understanding of the application's features, functions, and capabilities to be able to answer user questions and provide guidance.
+
 • Admins should be able to promote members to admin status.
+
 • The admin should establish clear guidelines for acceptable behavior on the application and ensure that all users are aware of these guidelines
+
 • The admin should monitor user activity on the application and identify users who violate the guidelines.
+
 • Admins should be able to change the space name and description.
+
 • Admins should have the ability to communicate effectively in multiple languages to provide support to users from different regions.
+
 • Admins should be able to communicate effectively with other team members and users of the application.
+
 • The admin should have access to system monitoring tools to monitor the application's performance and identify any bottlenecks or issues in real-time.
+
 • Admins should be able to change the recommended posts and members for the space.
+
 • The admin should communicate clearly and concisely to avoid any confusion or miscommunication.
+
 • Admins should be able to send notifications to all members of the space.
+
 The admin should provide users with education and training on fraud prevention best practices, such as password management, phishing prevention, and social engineering awareness
+
 • The admin should monitor compliance with relevant laws and regulations related to fraud prevention
+
 • The admin should regularly monitor the application's performance, including its speed, response time, and availability, to ensure that it is functioning correctly.
+
 • The admin should analyze user behavior to identify suspicious activities, such as multiple account creation 
+
 • The admin should continuously monitor the new technology's performance and identify areas for improvement to optimize its functionality.
+
 • The admin should ensure that the new technology is compatible with the existing infrastructure, including software and hardware components.
+
 • The admin should analyze the cost of implementing new technology, including licensing fees, hardware requirements, and personnel costs.
+
 • The admin should regularly monitor the progress of the project and adjust plans as needed to ensure that the deadlines are met.
+
 • The admin should have excellent time-management skills and be able to prioritize tasks based on their importance and urgency.
 
 
