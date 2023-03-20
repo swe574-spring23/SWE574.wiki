@@ -11,8 +11,8 @@ Users will be able to highlight or annotate a word, a sentence, or a paragraph.
 
 > Users can engage in content, engage with other users and discover things.  
 
-![image](https://user-images.githubusercontent.com/96684213/222963863-1793436e-99d1-4acb-a0c3-e2ceb7902acf.png)
 
+<img width="531" alt="Screen Shot 2023-03-20 at 18 56 10" src="https://user-images.githubusercontent.com/35579090/226397079-baa75ab4-eabf-41b9-a572-bbd35db96f36.png">
 
 
 ## Spaces
@@ -22,6 +22,7 @@ Space section shows the spaces allocated for specific topic or interest.
 Users will be able to recommended based on their interest.
 
 
+<img width="632" alt="Screen Shot 2023-03-20 at 18 49 32" src="https://user-images.githubusercontent.com/35579090/226397173-7a6ff44d-930e-454b-8b40-df2de2bd8a50.png">
 
 ## My Account
 When a user access their profile page, they will be able to see below;
