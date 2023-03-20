@@ -27,6 +27,18 @@
 
 **Space=** Where users create and/or attends communities gathered around a specific topic and share/view posts.
 
+## Elicitation Questions
+
+- What kind of spaces are you interested in creating or joining?
+- How important is it for you to be able to search for spaces by keywords or view recommended spaces?
+- What features would you like to see in a space that would make it more engaging or useful for you?
+- How do you think moderators should manage spaces and their members?
+- What kind of content or behavior do you think should be reported to moderators?
+- How important is it for you to have a fast response time when using the Space Feature?
+- What do you think about the policy requirements for spaces?
+- What do you think about the requirements for admins and moderators?
+- How do you think users should manage their own space membership and roles?
+
 ## Functional Requirements
 
 ### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
