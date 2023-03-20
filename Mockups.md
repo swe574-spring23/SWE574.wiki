@@ -11,7 +11,7 @@ Users will be able to highlight or annotate a word, a sentence, or a paragraph.
 
 > Users can engage in content, engage with other users and discover things.  
 
-<img width="632" alt="Screen Shot 2023-03-20 at 18 49 32" src="https://user-images.githubusercontent.com/35579090/226395072-2ccd8e90-a415-4807-b1bf-a671ed626626.png">
+![image](https://user-images.githubusercontent.com/96684213/222963863-1793436e-99d1-4acb-a0c3-e2ceb7902acf.png)
 
 
 
