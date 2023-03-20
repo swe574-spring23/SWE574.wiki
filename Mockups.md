@@ -24,6 +24,9 @@ Users will be able to recommended based on their interest.
 
 <img width="632" alt="Screen Shot 2023-03-20 at 18 49 32" src="https://user-images.githubusercontent.com/35579090/226397173-7a6ff44d-930e-454b-8b40-df2de2bd8a50.png">
 
+<img width="632" alt="Screen Shot 2023-03-20 at 18 49 23" src="https://user-images.githubusercontent.com/35579090/226397542-a9d4f292-714c-416c-92f7-3d805a6606fb.png">
+
+
 ## My Account
 When a user access their profile page, they will be able to see below;
 
