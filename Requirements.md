@@ -186,6 +186,24 @@
 
 • The system shall also recommend relevant spaces to users based on their user profiles.
 
+### [Badges]
+
+• Users shall be able to earn a badge.
+
+• Users shall be able to earn different types of badges.
+
+• Users shall be able to learn the criteria required to earn a badge.
+
+• Users shall be able to see the earned badges on user profiles.
+
+• The badges shall have a meaningful name.
+
+• The badges shall have a description.
+
+• The badges shall have an image.
+
+• The system shall notify the user when a badge is earned.
+
 ## Non-Functional Requirements
 ### Usability & Performance
 1.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
