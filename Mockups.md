@@ -11,8 +11,8 @@ Users will be able to highlight or annotate a word, a sentence, or a paragraph.
 
 > Users can engage in content, engage with other users and discover things.  
 
+<img width="632" alt="Screen Shot 2023-03-20 at 18 49 32" src="https://user-images.githubusercontent.com/35579090/226395072-2ccd8e90-a415-4807-b1bf-a671ed626626.png">
 
-![image](https://user-images.githubusercontent.com/96684213/222981265-dd13d1b1-1e40-4715-8bca-4df82bdb053e.png)
 
 
 ## Spaces
@@ -21,7 +21,6 @@ Space section shows the spaces allocated for specific topic or interest.
 
 Users will be able to recommended based on their interest.
 
-![Spacefeed](https://balsamiq.cloud/swdllqc/ptgjv28/r5693)
 
 
 ## My Account
