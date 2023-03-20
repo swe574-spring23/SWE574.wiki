@@ -1,10 +1,11 @@
 ## Project Milestones
 
 
-1. Define requirements for Space & Annotation Feature - 2 weeks
-2. Define user space management requirements for Space Feature - 1 week
-3. Develop wireframes and UI design for Space Feature - 2 weeks
-4. Develop frontend UI & backend for Space & Annotation Feature - 6 weeks
-5. MVP Review - 24.04.2023
-6. Test and debug Annotation & Space Feature - 3 weeks
-7. Launch Space & Annotation Feature - 1 week
+* Define requirements for Space & Annotation Feature - 1 week DONE
+* Define user space management requirements for Space Feature - 1 week DONE
+* Develop wireframes and UI design for Space Feature - 1 week DONE
+* First review - Requirements and basic features- 27.03.2023
+* Develop frontend UI & backend for Space & Annotation Feature - 4 weeks
+* MVP Review - 10.04.2023
+* Test and debug Annotation & Space Feature - 3 weeks
+* Launch Space & Annotation Feature - 1 week
