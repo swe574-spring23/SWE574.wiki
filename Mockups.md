@@ -21,8 +21,7 @@ Space section shows the spaces allocated for specific topic or interest.
 
 Users will be able to recommended based on their interest.
 
-![image](https://user-images.githubusercontent.com/96684213/222963863-1793436e-99d1-4acb-a0c3-e2ceb7902acf.png)
-
+![Spacefeed](https://balsamiq.cloud/swdllqc/ptgjv28/r5693)
 
 
 ## My Account
