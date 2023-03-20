@@ -27,6 +27,7 @@ Our project aims to develop a web-based application that will help users to stor
 * [Mumtaz Eralp Unver](https://github.com/eralp85)
 * [Sahin Kapan](https://github.com/SahinKapan)
 * [Ceyda Duzgec](https://github.com/ceydaduzgec)
+* [Emre Fisek](https://github.com/efisek)
 
 ## Project Timeline
 Here is the timeline for our project:
