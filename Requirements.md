@@ -186,7 +186,7 @@
 
 • The system shall also recommend relevant spaces to users based on their user profiles.
 
-### [Badges]
+### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
 • Users shall be able to earn a badge.
 
