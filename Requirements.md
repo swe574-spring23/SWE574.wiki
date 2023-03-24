@@ -115,7 +115,7 @@
 
 ### Space Admin Requirements
 
-* Creator of the space directly recognized as admin.
+• Creator of the space directly recognized as admin.
 
 • Admins can create space policies.
 
