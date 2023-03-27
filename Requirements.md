@@ -47,27 +47,27 @@ D- Scenarios
 
 #### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
- Annotations shall be attached to a target, which is the resource or piece of content. 
+1.  Annotations shall be attached to a target, which is the resource or piece of content. 
 
- Annotation target can be any web resource, such as a webpage, image, or video.
+1.  Annotation target can be any web resource, such as a webpage, image, or video.
 
- Annotation target shall be well-defined and easily identifiable.
+1.  Annotation target shall be well-defined and easily identifiable.
 
- Annotations shall have a body, which is the content of the annotation or information being added to the target.
+1.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
 
- Annotation body can be any type of data, such as text, images, or audio.
+1.  Annotation body can be any type of data, such as text, images, or audio.
 
- Annotation body shall be clear, concise, and relevant to the target.
+1.  Annotation body shall be clear, concise, and relevant to the target.
 
- Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
+1.  Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
 
- Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
+1.  Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
 
- Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
+1.  Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
 
- Annotations shall have a motivation, which is the reason for creating the annotation. 
+1.  Annotations shall have a motivation, which is the reason for creating the annotation. 
 
- Annotations may have an agent, which is the person or software that created the annotation. As such;
+1.  Annotations may have an agent, which is the person or software that created the annotation. As such;
 
 1.  Users shall be able to highlight a text.
 
