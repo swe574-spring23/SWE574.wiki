@@ -87,6 +87,11 @@ D- Scenarios
 
 #### Semantic Tag
 
+1. Users shall be able to post new links by creating either descriptive or informative tags.
+
+1. Semantic tags shall use schema markup language of JSON-LD to make easier for other applications to understand the meaning and purpose of the information.
+
+1. System shall use appropriate semantic tags to offer consistency throughout the project.
 
 #### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
