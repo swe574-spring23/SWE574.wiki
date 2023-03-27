@@ -87,84 +87,84 @@ a.19.  Users shall be able to delete comments under annotations they create.
 
 #### Semantic Tag
 
-1. Users shall be able to post new links by creating either descriptive or informative tags.
+b.1. Users shall be able to post new links by creating either descriptive or informative tags.
 
-1. Semantic tags shall use schema markup language of JSON-LD to make easier for other applications to understand the meaning and purpose of the information.
+b.2. Semantic tags shall use schema markup language of JSON-LD to make easier for other applications to understand the meaning and purpose of the information.
 
-1. System shall use appropriate semantic tags to offer consistency throughout the project.
+b.3. System shall use appropriate semantic tags to offer consistency throughout the project.
 
 #### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
-1.  Users shall be able to create a Space.
+c.1.  Users shall be able to create a Space.
 
-1.  Users shall be able to join a Space.
+c.2.  Users shall be able to join a Space.
 
-1.  Users shall be able to share a post on a space.
+c.3.  Users shall be able to share a post on a space.
 
-1.  Users shall be able to see top rated, newest posts in space.
+c.4.  Users shall be able to see top rated, newest posts in space.
 
-1.  Users shall be able to see his/her posts shared in space.
+c.5.  Users shall be able to see his/her posts shared in space.
 
-1.  Users should be able to view a list of spaces they have joined.
+c.6.  Users should be able to view a list of spaces they have joined.
 
-1.  Users should be able to view a list of recommended spaces based on their interests and activity.
+c.7.  Users should be able to view a list of recommended spaces based on their interests and activity.
 
-1.  Users should be able to search for spaces by keywords.
+c.8.  Users should be able to search for spaces by keywords.
 
-1.  Users should be able to view a list of spaces ordered by popularity or activity.
+c.9.  Users should be able to view a list of spaces ordered by popularity or activity.
 
-1.  Users must accept space policy during application.
+c.10.  Users must accept space policy during application.
 
-1.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
+c.11.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
 
-1.  Users should be able to leave spaces.
+c.12.  Users should be able to leave spaces.
 
-1.  Users should be able to report inappropriate content or behavior within a space to moderators.
+c.13.  Users should be able to report inappropriate content or behavior within a space to moderators.
 
 
 #### Space Policy Requirements
 
-1. Spaces should have a name and description.
+d.1. Spaces should have a name and description.
 
-1. Spaces should have a list of moderators who can manage the space and its members.
+d.2. Spaces should have a list of moderators who can manage the space and its members.
 
-1. Spaces should have a list of members who have joined the space.
+d.3. Spaces should have a list of members who have joined the space.
 
-1. Spaces should have a list of posts made by members.
+d.4. Spaces should have a list of posts made by members.
 
-1. Spaces should have a list of recommended posts based on the interests of the members.
+d.5. Spaces should have a list of recommended posts based on the interests of the members.
 
-1. Spaces should have a list of recommended members based on their interests and activity.
+d.6. Spaces should have a list of recommended members based on their interests and activity.
 
-1. Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
+d.7. Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
 
-1. Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
+d.8. Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
 
-1. Members must be able to report inappropriate content or behavior within a space.
+d.9. Members must be able to report inappropriate content or behavior within a space.
 
-1. Spaces that violate the policy requirements may be removed or disabled.
+d.10. Spaces that violate the policy requirements may be removed or disabled.
 
-1. Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
+d.11. Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
 #### Space Admin Requirements
 
-1. Creator of the space directly recognized as admin.
+e.1. Creator of the space directly recognized as admin.
 
-1. Admins can create space policies.
+e.2. Admins can create space policies.
 
-1. Admins and moderators should be able to remove posts that violate the space policy requirements.
+e.3. Admins and moderators should be able to remove posts that violate the space policy requirements.
 
-1. Admins and moderators should be able to remove members who violate the space policy requirements.
+e.4. Admins and moderators should be able to remove members who violate the space policy requirements.
 
-1. Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
+e.5. Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
 
-1. Admins should be able to promote members to moderator status.
+e.6. Admins should be able to promote members to moderator status.
 
-1. The moderators should monitor user activity on the application and identify users who violate the guidelines.
+e.7. The moderators should monitor user activity on the application and identify users who violate the guidelines.
 
-1. Admins should be able to change the space name and description.
+e.8. Admins should be able to change the space name and description.
 
-1. Admins should be able to send notifications to all members of the space.
+e.9. Admins should be able to send notifications to all members of the space.
 
 
 
