@@ -47,131 +47,131 @@ D- Scenarios
 
 #### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
-• Users shall be able to highlight a text.
+1.  Users shall be able to highlight a text.
 
-• Users shall be able to annotate a text.
+1.  Users shall be able to annotate a text.
 
-• Users shall be able to make comment on another users' annotation.
+1.  Users shall be able to make comment on another users' annotation.
 
-• Users shall be able to share annotations.
+1.  Users shall be able to share annotations.
 
-• Users shall be able to edit annotations they create.
+1.  Users shall be able to edit annotations they create.
 
-• Users shall be able to delete annotations they create.
+1.  Users shall be able to delete annotations they create.
 
-• Users shall be able to edit comments under annotations they create.
+1.  Users shall be able to edit comments under annotations they create.
 
-• Users shall be able to delete comments under annotations they create.
+1.  Users shall be able to delete comments under annotations they create.
 
 #### Semantic Tag
 
 
 #### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
-• Users shall be able to create a Space.
+1.  Users shall be able to create a Space.
 
-• Users shall be able to join a Space.
+1.  Users shall be able to join a Space.
 
-• Users shall be able to share a post on a space.
+1.  Users shall be able to share a post on a space.
 
-• Users shall be able to see top rated, newest posts in space.
+1.  Users shall be able to see top rated, newest posts in space.
 
-• Users shall be able to see his/her posts shared in space.
+1.  Users shall be able to see his/her posts shared in space.
 
-• Users should be able to view a list of spaces they have joined.
+1.  Users should be able to view a list of spaces they have joined.
 
-• Users should be able to view a list of recommended spaces based on their interests and activity.
+1.  Users should be able to view a list of recommended spaces based on their interests and activity.
 
-• Users should be able to search for spaces by keywords.
+1.  Users should be able to search for spaces by keywords.
 
-• Users should be able to view a list of spaces ordered by popularity or activity.
+1.  Users should be able to view a list of spaces ordered by popularity or activity.
 
-• Users must accept space policy during application.
+1.  Users must accept space policy during application.
 
-• Users should be able to view their own space membership status and roles (i.e. member or moderator).
+1.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
 
-• Users should be able to leave spaces.
+1.  Users should be able to leave spaces.
 
-• Users should be able to report inappropriate content or behavior within a space to moderators.
+1.  Users should be able to report inappropriate content or behavior within a space to moderators.
 
 
 #### Space Policy Requirements
 
-• Spaces should have a name and description.
+1. Spaces should have a name and description.
 
-• Spaces should have a list of moderators who can manage the space and its members.
+1. Spaces should have a list of moderators who can manage the space and its members.
 
-• Spaces should have a list of members who have joined the space.
+1. Spaces should have a list of members who have joined the space.
 
-• Spaces should have a list of posts made by members.
+1. Spaces should have a list of posts made by members.
 
-• Spaces should have a list of recommended posts based on the interests of the members.
+1. Spaces should have a list of recommended posts based on the interests of the members.
 
-• Spaces should have a list of recommended members based on their interests and activity.
+1. Spaces should have a list of recommended members based on their interests and activity.
 
-• Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
+1. Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
 
-• Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
+1. Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
 
-• Members must be able to report inappropriate content or behavior within a space.
+1. Members must be able to report inappropriate content or behavior within a space.
 
-• Spaces that violate the policy requirements may be removed or disabled.
+1. Spaces that violate the policy requirements may be removed or disabled.
 
-• Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
+1. Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
 #### Space Admin Requirements
 
-• Creator of the space directly recognized as admin.
+1. Creator of the space directly recognized as admin.
 
-• Admins can create space policies.
+1. Admins can create space policies.
 
-• Admins and moderators should be able to remove posts that violate the space policy requirements.
+1. Admins and moderators should be able to remove posts that violate the space policy requirements.
 
-• Admins and moderators should be able to remove members who violate the space policy requirements.
+1. Admins and moderators should be able to remove members who violate the space policy requirements.
 
-• Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
+1. Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
 
-• Admins should be able to promote members to moderator status.
+1. Admins should be able to promote members to moderator status.
 
-• The moderators should monitor user activity on the application and identify users who violate the guidelines.
+1. The moderators should monitor user activity on the application and identify users who violate the guidelines.
 
-• Admins should be able to change the space name and description.
+1. Admins should be able to change the space name and description.
 
-• Admins should be able to send notifications to all members of the space.
+1. Admins should be able to send notifications to all members of the space.
 
 
 
 #### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-• Users shall be able to get recommendations.
+1. Users shall be able to get recommendations.
 
-• Users shall be able to get a badge based on predefined accomplishments. 
+1. Users shall be able to get a badge based on predefined accomplishments. 
 
 #### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
-• The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
+1. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
-• The system shall have the capability to recommend relevant posts to users.
+1. The system shall have the capability to recommend relevant posts to users.
 
-• The system shall also recommend relevant spaces to users based on their user profiles.
+1. The system shall also recommend relevant spaces to users based on their user profiles.
 
 #### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-• Users shall be able to earn a badge.
+1. Users shall be able to earn a badge.
 
-• Users shall be able to earn different types of badges.
+1. Users shall be able to earn different types of badges.
 
-• Users shall be able to learn the criteria required to earn a badge.
+1. Users shall be able to learn the criteria required to earn a badge.
 
-• Users shall be able to see the earned badges on user profiles.
+1. Users shall be able to see the earned badges on user profiles.
 
-• The badges shall have a meaningful name.
+1. The badges shall have a meaningful name.
 
-• The badges shall have a description.
+1. The badges shall have a description.
 
-• The badges shall have an image.
+1. The badges shall have an image.
 
-• The system shall notify the user when a badge is earned.
+1. The system shall notify the user when a badge is earned.
 
 ### b- Non-Functional Requirements
 #### Usability & Performance
