@@ -210,3 +210,12 @@ i.4.	The application must be scalable enough to support 100.000 visits at the sa
 j.1.	The password information shall never be visible at any page of the website.
 j.2.	The username and password records shall not be viewed or updated by unauthorised users.
 
+
+## D . User Scenario
+User Scenario:
+
+Sarah is a social media enthusiast who loves to connect with people and share her thoughts and opinions on various topics. She is always looking for new communities to join and engage with like-minded individuals. One day, she discovers the Space Feature of the application and decides to give it a try.
+
+After logging into the application, Sarah navigates to the Space Feature and begins searching for spaces that match her interests. She types in keywords related to her hobbies and areas of expertise and is presented with a list of spaces that meet her criteria. She selects a few spaces that catch her eye and joins them with a single click.
+
+As Sarah explores the spaces she has joined, she discovers a vibrant community of like-minded individuals who share her passion for various topics. She enjoys reading the posts made by other members and decides to create a few posts of her own to share her thoughts and opinions. Annotation part to be added.
