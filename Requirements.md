@@ -47,43 +47,43 @@ D- Scenarios
 
 #### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
-1.  Annotations shall be attached to a target, which is the resource or piece of content. 
+a.1.  Annotations shall be attached to a target, which is the resource or piece of content. 
 
-1.  Annotation target can be any web resource, such as a webpage, image, or video.
+a.2.  Annotation target can be any web resource, such as a webpage, image, or video.
 
-1.  Annotation target shall be well-defined and easily identifiable.
+a.3.  Annotation target shall be well-defined and easily identifiable.
 
-1.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
+a.4.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
 
-1.  Annotation body can be any type of data, such as text, images, or audio.
+a.5.  Annotation body can be any type of data, such as text, images, or audio.
 
-1.  Annotation body shall be clear, concise, and relevant to the target.
+a.6.  Annotation body shall be clear, concise, and relevant to the target.
 
-1.  Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
+a.7.  Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
 
-1.  Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
+a.8.  Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
 
-1.  Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
+a.9.  Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
 
-1.  Annotations shall have a motivation, which is the reason for creating the annotation. 
+a.10.  Annotations shall have a motivation, which is the reason for creating the annotation. 
 
-1.  Annotations may have an agent, which is the person or software that created the annotation. As such;
+a.11.  Annotations may have an agent, which is the person or software that created the annotation. As such;
 
-1.  Users shall be able to highlight a text.
+a.12.  Users shall be able to highlight a text.
 
-1.  Users shall be able to annotate a text.
+a.13.  Users shall be able to annotate a text.
 
-1.  Users shall be able to make comment on another users' annotation.
+a.14.  Users shall be able to make comment on another users' annotation.
 
-1.  Users shall be able to share annotations.
+a.15.  Users shall be able to share annotations.
 
-1.  Users shall be able to edit annotations they create.
+a.16.  Users shall be able to edit annotations they create.
 
-1.  Users shall be able to delete annotations they create.
+a.17.  Users shall be able to delete annotations they create.
 
-1.  Users shall be able to edit comments under annotations they create.
+a.18.  Users shall be able to edit comments under annotations they create.
 
-1.  Users shall be able to delete comments under annotations they create.
+a.19.  Users shall be able to delete comments under annotations they create.
 
 #### Semantic Tag
 
