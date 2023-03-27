@@ -1,17 +1,17 @@
-#Table of Content:
+## Table of Content
 
-1- Glossary and Terminology
+A- Glossary and Terminology
 
-2- Draft Requirements
+B- Elicitation Questions
 
-3- Elicitation Questions
+C- Requirements
 
-4- Scenarios
+D- Scenarios
 
 ***
 
 
-## Glossary and Terminology
+## A- Glossary and Terminology
 
 **User =** User describes people who have registered the website with their valid e-mail and username.
 
@@ -23,11 +23,13 @@
 
 **Badges=** Indicator of accomplishments.
 
-**Annotations=** Interactive communication feature that enables sharing, commenting, etc.
+**Annotations=** Annotations are used to convey information about a resource or associations between resources. For detailed information check out [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Annotations) Wiki Page.
 
 **Space=** Where users create and/or attends communities gathered around a specific topic and share/view posts.
 
-## Elicitation Questions
+**Semantic Tag=** It is a markup element or attribute used to provide contextual meaning or structure to a piece of content in a document, typically within HTML or XML files.
+
+## B- Elicitation Questions
 
 - What kind of spaces are you interested in creating or joining?
 - How important is it for you to be able to search for spaces by keywords or view recommended spaces?
@@ -39,9 +41,11 @@
 - What do you think about the requirements for admins and moderators?
 - How do you think users should manage their own space membership and roles?
 
-## Functional Requirements
+## C- Requirements
 
-### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
+### a- Functional Requirements
+
+#### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
 • Users shall be able to highlight a text.
 
@@ -59,8 +63,10 @@
 
 • Users shall be able to delete comments under annotations they create.
 
+#### Semantic Tag
 
-### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
+
+#### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
 • Users shall be able to create a Space.
 
@@ -89,7 +95,7 @@
 • Users should be able to report inappropriate content or behavior within a space to moderators.
 
 
-### Space Policy Requirements
+#### Space Policy Requirements
 
 • Spaces should have a name and description.
 
@@ -113,7 +119,7 @@
 
 • Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
-### Space Admin Requirements
+#### Space Admin Requirements
 
 • Creator of the space directly recognized as admin.
 
@@ -135,13 +141,13 @@
 
 
 
-### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
+#### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
 • Users shall be able to get recommendations.
 
 • Users shall be able to get a badge based on predefined accomplishments. 
 
-### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
+#### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
 • The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
@@ -149,7 +155,7 @@
 
 • The system shall also recommend relevant spaces to users based on their user profiles.
 
-### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
+#### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
 • Users shall be able to earn a badge.
 
@@ -167,13 +173,13 @@
 
 • The system shall notify the user when a badge is earned.
 
-## Non-Functional Requirements
-### Usability & Performance
+### b- Non-Functional Requirements
+#### Usability & Performance
 1.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
 2.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
 3.	The website must have at least  95% uptime.
 4.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
-### Security
+#### Security
 1.	The password information shall never be visible at any page of the website.
 2.	The username and password records shall not be viewed or updated by unauthorised users.
 
