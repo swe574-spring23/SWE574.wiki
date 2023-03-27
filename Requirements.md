@@ -99,7 +99,7 @@ c.1.  Users shall be able to create a Space.
 
 c.2.  Users shall be able to join a Space.
 
-c.3.  Users shall be able to share a post on a space.
+c.3.  Users shall be able to share a post on a space when they have permission for sharing.
 
 c.4.  Users shall be able to see top rated, newest posts in space.
 
@@ -144,7 +144,7 @@ d.9. Members must be able to report inappropriate content or behavior within a s
 
 d.10. Spaces that violate the policy requirements may be removed or disabled.
 
-d.11. Company reserves the right to remove or disable spaces that violate the policy requirements at any time.
+d.11. The admin of the system reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
 #### Space Admin Requirements
 
