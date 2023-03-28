@@ -180,35 +180,35 @@ D- Scenarios
 
 59. The system shall have the capability to recommend relevant posts to users.
 
-g.3. The system shall also recommend relevant spaces to users based on their user profiles.
+60. The system shall also recommend relevant spaces to users based on their user profiles.
 
 #### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-h.1. Users shall be able to earn a badge.
+61. Users shall be able to earn a badge.
 
-h.2. Users shall be able to earn different types of badges.
+62. Users shall be able to earn different types of badges.
 
-h.3. Users shall be able to learn the criteria required to earn a badge.
+63. Users shall be able to learn the criteria required to earn a badge.
 
-h.4. Users shall be able to see the earned badges on user profiles.
+64. Users shall be able to see the earned badges on user profiles.
 
-h.5. The badges shall have a meaningful name.
+65. The badges shall have a meaningful name.
 
-h.6. The badges shall have a description.
+66. The badges shall have a description.
 
-h.7. The badges shall have an image.
+67. The badges shall have an image.
 
-h.8. The system shall notify the user when a badge is earned.
+68. The system shall notify the user when a badge is earned.
 
 ### b- Non-Functional Requirements
 #### Usability & Performance
-i.1.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
-i.2.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
-i.3.	The website must have at least  95% uptime.
-i.4.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
+69.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
+70.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
+71.	The website must have at least  95% uptime.
+72.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
 #### Security
-j.1.	The password information shall never be visible at any page of the website.
-j.2.	The username and password records shall not be viewed or updated by unauthorised users.
+73.	The password information shall never be visible at any page of the website.
+74.	The username and password records shall not be viewed or updated by unauthorised users.
 
 
 ## D . User Scenario
