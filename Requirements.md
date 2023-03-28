@@ -47,88 +47,88 @@ D- Scenarios
 
 #### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
-a.1.  Annotations shall be attached to a target, which is the resource or piece of content. 
+1.  Annotations shall be attached to a target, which is the resource or piece of content. 
 
-a.2.  Annotation target can be any web resource, such as a webpage, image, or video.
+2.  Annotation target can be any web resource, such as a webpage, image, or video.
 
-a.3.  Annotation target shall be well-defined and easily identifiable.
+3.  Annotation target shall be well-defined and easily identifiable.
 
-a.4.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
+4.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
 
-a.5.  Annotation body can be any type of data, such as text, images, or audio.
+5.  Annotation body can be any type of data, such as text, images, or audio.
 
-a.6.  Annotation body shall be clear, concise, and relevant to the target.
+6.  Annotation body shall be clear, concise, and relevant to the target.
 
-a.7.  Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
+7.  Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
 
-a.8.  Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
+8.  Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
 
-a.9.  Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
+9.  Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
 
-a.10.  Annotations shall have a motivation, which is the reason for creating the annotation. 
+10.  Annotations shall have a motivation, which is the reason for creating the annotation. 
 
-a.11.  Annotations may have an agent, which is the person or software that created the annotation. As such;
+11.  Annotations may have an agent, which is the person or software that created the annotation. As such;
 
-a.12.  Users shall be able to highlight a text.
+12.  Users shall be able to highlight a text.
 
-a.13.  Users shall be able to annotate a text.
+13.  Users shall be able to annotate a text.
 
-a.14.  Users shall be able to make comment on another users' annotation.
+14.  Users shall be able to make comment on another users' annotation.
 
-a.15.  Users shall be able to share annotations.
+15.  Users shall be able to share annotations.
 
-a.16.  Users shall be able to edit annotations they create.
+16.  Users shall be able to edit annotations they create.
 
-a.17.  Users shall be able to delete annotations they create.
+17.  Users shall be able to delete annotations they create.
 
-a.18.  Users shall be able to edit comments under annotations they create.
+18.  Users shall be able to edit comments under annotations they create.
 
-a.19.  Users shall be able to delete comments under annotations they create.
+19.  Users shall be able to delete comments under annotations they create.
 
 #### Semantic Tag
 
-b.1. Users shall be able to post new links by creating either descriptive or informative tags.
+20. Users shall be able to post new links by creating either descriptive or informative tags.
 
-b.2. Semantic tags shall use schema markup language of JSON-LD to make easier for other applications to understand the meaning and purpose of the information.
+21. Semantic tags shall use schema markup language of JSON-LD to make easier for other applications to understand the meaning and purpose of the information.
 
-b.3. System shall use appropriate semantic tags to offer consistency throughout the project.
+22 . System shall use appropriate semantic tags to offer consistency throughout the project.
 
 #### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
-c.1.  Users shall be able to create a Space.
+23.  Users shall be able to create a Space.
 
-c.2.  Users shall be able to join a Space.
+24.  Users shall be able to join a Space.
 
-c.3.  Users shall be able to share a post on a space when they have permission for sharing.
+25.  Users shall be able to share a post on a space when they have permission for sharing.
 
-c.4.  Users shall be able to see top rated, newest posts in space.
+26.  Users shall be able to see top rated, newest posts in space.
 
-c.5.  Users shall be able to see his/her posts shared in space.
+27.  Users shall be able to see his/her posts shared in space.
 
-c.6.  Users should be able to view a list of spaces they have joined.
+28.  Users should be able to view a list of spaces they have joined.
 
-c.7.  Users should be able to view a list of recommended spaces based on their interests and activity.
+29.  Users should be able to view a list of recommended spaces based on their interests and activity.
 
-c.8.  Users should be able to search for spaces by keywords.
+30.  Users should be able to search for spaces by keywords.
 
-c.9.  Users should be able to view a list of spaces ordered by popularity or activity.
+31.  Users should be able to view a list of spaces ordered by popularity or activity.
 
-c.10.  Users must accept space policy during application.
+32.  Users must accept space policy during application.
 
-c.11.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
+33.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
 
-c.12.  Users should be able to leave spaces.
+34.  Users should be able to leave spaces.
 
-c.13.  Users should be able to report inappropriate content or behavior within a space to moderators.
+35.  Users should be able to report inappropriate content or behavior within a space to moderators.
 
 
 #### Space Policy Requirements
 
-d.1. Spaces should have a name and description.
+36. Spaces should have a name and description.
 
-d.2. Spaces should have a list of moderators who can manage the space and its members.
+37. Spaces should have a list of moderators who can manage the space and its members.
 
-d.3. Spaces should have a list of members who have joined the space.
+38. Spaces should have a list of members who have joined the space.
 
 d.4. Spaces should have a list of posts made by members.
 
