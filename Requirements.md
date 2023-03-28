@@ -130,55 +130,55 @@ D- Scenarios
 
 38. Spaces should have a list of members who have joined the space.
 
-d.4. Spaces should have a list of posts made by members.
+39. Spaces should have a list of posts made by members.
 
-d.5. Spaces should have a list of recommended posts based on the interests of the members.
+40. Spaces should have a list of recommended posts based on the interests of the members.
 
-d.6. Spaces should have a list of recommended members based on their interests and activity.
+41. Spaces should have a list of recommended members based on their interests and activity.
 
-d.7. Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
+42. Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
 
-d.8. Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
+43. Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
 
-d.9. Members must be able to report inappropriate content or behavior within a space.
+44. Members must be able to report inappropriate content or behavior within a space.
 
-d.10. Spaces that violate the policy requirements may be removed or disabled.
+45. Spaces that violate the policy requirements may be removed or disabled.
 
-d.11. The admin of the system reserves the right to remove or disable spaces that violate the policy requirements at any time.
+46. The admin of the system reserves the right to remove or disable spaces that violate the policy requirements at any time.
 
 #### Space Admin Requirements
 
-e.1. Creator of the space directly recognized as admin.
+47. Creator of the space directly recognized as admin.
 
-e.2. Admins can create space policies.
+48. Admins can create space policies.
 
-e.3. Admins and moderators should be able to remove posts that violate the space policy requirements.
+49. Admins and moderators should be able to remove posts that violate the space policy requirements.
 
-e.4. Admins and moderators should be able to remove members who violate the space policy requirements.
+50. Admins and moderators should be able to remove members who violate the space policy requirements.
 
-e.5. Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
+51. Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
 
-e.6. Admins should be able to promote members to moderator status.
+52. Admins should be able to promote members to moderator status.
 
-e.7. The moderators should monitor user activity on the application and identify users who violate the guidelines.
+53. The moderators should monitor user activity on the application and identify users who violate the guidelines.
 
-e.8. Admins should be able to change the space name and description.
+54. Admins should be able to change the space name and description.
 
-e.9. Admins should be able to send notifications to all members of the space.
+55. Admins should be able to send notifications to all members of the space.
 
 
 
 #### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-f.1. Users shall be able to get recommendations.
+56. Users shall be able to get recommendations.
 
-f.2. Users shall be able to get a badge based on predefined accomplishments. 
+57. Users shall be able to get a badge based on predefined accomplishments. 
 
 #### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
-g.1. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
+58. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
-g.2. The system shall have the capability to recommend relevant posts to users.
+59. The system shall have the capability to recommend relevant posts to users.
 
 g.3. The system shall also recommend relevant spaces to users based on their user profiles.
 
