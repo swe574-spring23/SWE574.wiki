@@ -11,22 +11,16 @@ The user badges are related to Comment, Post, Follower and Space.
 3. CommentKing will be awarded after the user has made at least 100 comments on posts.
 
 ### Post
-Newbie - awarded after the user has made their first post.
-
-Prolific - awarded after the user has made at least 3 posts.
-
-Influencer - awarded after the user has made at least 5 posts.
+1. Rookie - awarded after the user has made their first post.
+2. Prolific - awarded after the user has made at least 3 posts.
+3. Influencer - awarded after the user has made at least 5 posts.
 
 ### Follower
-Social Butterfly - awarded after the user has gained their first follower.
-
-Trendsetter - awarded after the user has gained at least 25 followers.
-
-Celebrity - awarded after the user has gained at least 100 followers.
+1. Social Butterfly - awarded after the user has gained their first follower.
+2. Trendsetter - awarded after the user has gained at least 25 followers.
+3. Celebrity - awarded after the user has gained at least 100 followers.
 
 ### Space
-Explorer - awarded after the user has created or participated in their first space.
-
-Organizer - awarded after the user has created at least 25 spaces.
-
-Community Builder - awarded after the user has created at least 50 spaces.
+1. Explorer - awarded after the user has created or participated in their first space.
+2. Organizer - awarded after the user has created at least 25 spaces.
+3. Community Builder - awarded after the user has created at least 50 spaces.
