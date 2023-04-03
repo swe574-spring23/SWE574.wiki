@@ -3,6 +3,7 @@
 It is important to determine and let the users know the criteria for earning badges.
 
 ## Badge Types and Criteria
+The user badges are related to Comment, Post, Follower and Space.
 
 ### Comment
 Commentator - awarded after the user has made at least 5 comments on a post.
