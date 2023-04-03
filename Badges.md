@@ -6,11 +6,9 @@ It is important to determine and let the users know the criteria for earning bad
 The user badges are related to Comment, Post, Follower and Space.
 
 ### Comment
-Commentator - awarded after the user has made at least 5 comments on a post.
-
-Chatty Cathy - awarded after the user has made at least 25 comments on posts.
-
-CommentKing - awarded after the user has made at least 100 comments on posts.
+1. Commentator will be awarded after the user has made at least 5 comments on a post.
+2. Chatty Cathy will be awarded after the user has made at least 25 comments on posts.
+3. CommentKing will be awarded after the user has made at least 100 comments on posts.
 
 ### Post
 Newbie - awarded after the user has made their first post.
