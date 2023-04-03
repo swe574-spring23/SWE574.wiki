@@ -95,50 +95,50 @@ D- Scenarios
 
 #### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
-23.  Users shall be able to create a Space.
+- [x] 23.  Users shall be able to create a Space.
 
-24.  Users shall be able to join a Space.
+- [x] 24.  Users shall be able to join a Space.
 
-25.  Users shall be able to share a post on a space when they have permission for sharing.
+- [ ] 25.  Users shall be able to share a post on a space when they have permission for sharing.
 
 26.  Users shall be able to see top rated, newest posts in space.
 
-27.  Users shall be able to see his/her posts shared in space.
+- [ ] 27.  Users shall be able to see his/her posts shared in space.
 
-28.  Users should be able to view a list of spaces they have joined.
+- [x] 28.  Users should be able to view a list of spaces they have joined.
 
 29.  Users should be able to view a list of recommended spaces based on their interests and activity.
 
-30.  Users should be able to search for spaces by keywords.
+- [x] 30.  Users should be able to search for spaces by keywords.
 
 31.  Users should be able to view a list of spaces ordered by popularity or activity.
 
 32.  Users must accept space policy during application.
 
-33.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
+- [ ] 33.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
 
-34.  Users should be able to leave spaces.
+- [x] 34.  Users should be able to leave spaces.
 
 35.  Users should be able to report inappropriate content or behavior within a space to moderators.
 
 
 #### Space Policy Requirements
 
-36. Spaces should have a name and description.
+- [x] 36. Spaces should have a name and description.
 
-37. Spaces should have a list of moderators who can manage the space and its members.
+- [x] 37. Spaces should have a list of moderators who can manage the space and its members.
 
-38. Spaces should have a list of members who have joined the space.
+- [x] 38. Spaces should have a list of members who have joined the space.
 
-39. Spaces should have a list of posts made by members.
+- [ ] 39. Spaces should have a list of posts made by members.
 
 40. Spaces should have a list of recommended posts based on the interests of the members.
 
 41. Spaces should have a list of recommended members based on their interests and activity.
 
-42. Space posts must not contain any content that is illegal, harmful, racist, sexist or offensive.
+42. Space posts must not contain any content that is inappropriate in space.
 
-43. Moderators must be active and responsive to reports of inappropriate content or behavior within their space.
+43. 
 
 44. Members must be able to report inappropriate content or behavior within a space.
 
@@ -148,7 +148,7 @@ D- Scenarios
 
 #### Space Admin Requirements
 
-47. Creator of the space directly recognized as admin.
+- [ ] 47. Creator of the space directly recognized as owner.
 
 48. Admins can create space policies.
 
