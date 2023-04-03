@@ -138,13 +138,13 @@ D- Scenarios
 
 42. Space posts must not contain any content that is inappropriate in space.
 
-43. 
+43. The admin of the system reserves the right to remove spaces at any time.
 
 44. Members must be able to report inappropriate content or behavior within a space.
 
 45. Spaces that violate the policy requirements may be removed or disabled.
 
-46. The admin of the system reserves the right to remove or disable spaces that violate the policy requirements at any time.
+46. Spaces should have a list of members that are granted the right to post if the space policy is defined as "only granted members can post".
 
 #### Space Admin Requirements
 
@@ -162,9 +162,9 @@ D- Scenarios
 
 53. The moderators should monitor user activity on the application and identify users who violate the guidelines.
 
-54. Admins should be able to change the space name and description.
+54. Admins should be able to change the space name.
 
-55. Admins should be able to send notifications to all members of the space.
+55. Admins should be able to change the space description.
 
 
 
