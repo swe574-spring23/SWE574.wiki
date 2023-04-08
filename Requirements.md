@@ -99,7 +99,7 @@ D- Scenarios
 
 - [x] 24.  Users shall be able to join a Space.
 
-- [ ] 25.  Users shall be able to share a post on a space when they have permission for sharing.
+- [x] 25.  Users shall be able to share a post on a space when they have permission for sharing.
 
 26.  Users shall be able to see top rated, newest posts in space.
 
@@ -107,11 +107,11 @@ D- Scenarios
 
 - [x] 28.  Users should be able to view a list of spaces they have joined.
 
-29.  Users should be able to view a list of recommended spaces based on their interests and activity.
+- [] 29.  Users should be able to view a list of recommended spaces based on their interests and activity.
 
 - [x] 30.  Users should be able to search for spaces by keywords.
 
-31.  Users should be able to view a list of spaces ordered by popularity or activity.
+- [x] 31.  Users should be able to view a list of spaces ordered by popularity or activity.
 
 32.  Users must accept space policy during application.
 
@@ -130,7 +130,7 @@ D- Scenarios
 
 - [x] 38. Spaces should have a list of members who have joined the space.
 
-- [ ] 39. Spaces should have a list of posts made by members.
+- [x] 39. Spaces should have a list of posts made by members.
 
 40. Spaces should have a list of recommended posts based on the interests of the members.
 
@@ -148,9 +148,9 @@ D- Scenarios
 
 #### Space Admin Requirements
 
-- [ ] 47. Creator of the space directly recognized as owner.
+- [x] 47. Creator of the space directly recognized as owner.
 
-48. Admins can create space policies.
+- [x] 48. Admins shall be able to define space policy.
 
 49. Admins and moderators should be able to remove posts that violate the space policy requirements.
 
@@ -176,11 +176,11 @@ D- Scenarios
 
 #### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
-58. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
+- [x] 58. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
-59. The system shall have the capability to recommend relevant posts to users.
+- [] 59. The system shall have the capability to recommend relevant posts to users.
 
-60. The system shall also recommend relevant spaces to users based on their user profiles.
+- [] 60. The system shall also recommend relevant spaces to users based on their user profiles.
 
 #### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
@@ -202,13 +202,13 @@ D- Scenarios
 
 ### b- Non-Functional Requirements
 #### Usability & Performance
-69.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
-70.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
-71.	The website must have at least  95% uptime.
-72.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
+- [x] 69.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
+- [x] 70.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
+- [x] 71.	The website must have at least  95% uptime.
+- [x] 72.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
 #### Security
-73.	The password information shall never be visible at any page of the website.
-74.	The username and password records shall not be viewed or updated by unauthorised users.
+- [x] 73.	The password information shall never be visible at any page of the website.
+- [x] 74.	The username and password records shall not be viewed or updated by unauthorised users.
 
 
 ## D . User Scenario
