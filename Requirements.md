@@ -136,13 +136,13 @@ D- Scenarios
 
 41. Spaces should have a list of recommended members based on their interests and activity.
 
-42. Space posts must not contain any content that is inappropriate in space.
+- [x] 42. Spaces should let all the members to be able to post if the policy is set as "All members can post".
 
-43. The admin of the system reserves the right to remove spaces at any time.
+- [] 43. The admin of the system reserves the right to remove spaces at any time.
 
 44. Members must be able to report inappropriate content or behavior within a space.
 
-45. Spaces that violate the policy requirements may be removed or disabled.
+- [x] 45. Spaces should let only moderators and space owner to be able to post if the policy is set as "Only moderators can post".
 
 46. Spaces should have a list of members that are granted the right to post if the space policy is defined as "only granted members can post".
 
