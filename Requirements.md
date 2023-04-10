@@ -101,7 +101,7 @@ D- Scenarios
 
 - [x] 25.  Users shall be able to share a post on a space when they have permission for sharing.
 
-26.  Users shall be able to see top rated, newest posts in space.
+- [x] 26.  Users shall be able to see posts sorted by newest posts in top in the related space.
 
 - [ ] 27.  Users shall be able to see his/her posts shared in space.
 
@@ -113,7 +113,7 @@ D- Scenarios
 
 - [x] 31.  Users should be able to view a list of spaces ordered by popularity or activity.
 
-32.  Users must accept space policy during application.
+- [x] 32.  Users should be able to view a list of all the spaces.
 
 - [ ] 33.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
 
@@ -156,11 +156,11 @@ D- Scenarios
 
 50. Admins and moderators should be able to remove members who violate the space policy requirements.
 
-51. Admins and moderators should be able to warn users who repeatedly violate the space policy requirements.
+51. Admins should be able to promote members to moderator status.
 
-52. Admins should be able to promote members to moderator status.
+52. Admins should be able to convert moderators back to ordinary members.
 
-53. The moderators should monitor user activity on the application and identify users who violate the guidelines.
+53. Admins should be able to change the space policy for posting rights.
 
 54. Admins should be able to change the space name.
 
