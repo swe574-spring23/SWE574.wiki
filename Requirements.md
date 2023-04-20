@@ -103,7 +103,7 @@ D- Scenarios
 
 - [x] 26.  Users shall be able to see posts sorted by newest posts in top in the related space.
 
-- [ ] 27.  Users shall be able to see his/her posts shared in space.
+- [x] 27.  Users shall be able to see his/her posts shared in space.
 
 - [x] 28.  Users should be able to view a list of spaces they have joined.
 
@@ -140,11 +140,11 @@ D- Scenarios
 
 - [] 43. The admin of the system reserves the right to remove spaces at any time.
 
-44. Members must be able to report inappropriate content or behavior within a space.
+- [x] 44. The members or moderators of the space shall not be able to change the space name or description.
 
 - [x] 45. Spaces should let only moderators and space owner to be able to post if the policy is set as "Only moderators can post".
 
-46. Spaces should have a list of members that are granted the right to post if the space policy is defined as "only granted members can post".
+- [x] 46. Spaces should let only the granted members to be able to post if the policy is set as "only granted members can post".
 
 #### Space Admin Requirements
 
@@ -152,19 +152,19 @@ D- Scenarios
 
 - [x] 48. Admins shall be able to define space policy.
 
-49. Admins and moderators should be able to remove posts that violate the space policy requirements.
+- [x] 49. Moderators should be able to remove posts that violate the space policy requirements.
 
-50. Admins and moderators should be able to remove members who violate the space policy requirements.
+- [x] 50. Moderators should be able to remove members who violate the space policy requirements.
 
-51. Admins should be able to promote members to moderator status.
+- [x] 51. Admins should be able to promote members to moderator status.
 
-52. Admins should be able to convert moderators back to ordinary members.
+- [x] 52. Admins should be able to remove moderators from the space.
 
-53. Admins should be able to change the space policy for posting rights.
+- [x] 53. Admins should be able to change the space policy for posting rights.
 
-54. Admins should be able to change the space name.
+- [x] 54. Admins and moderators should be able to grant posting rights to members.
 
-55. Admins should be able to change the space description.
+- [x] 55. Admins and moderators should be able to remove posting rights from granted members.
 
 
 
@@ -178,7 +178,7 @@ D- Scenarios
 
 - [x] 58. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
-- [] 59. The system shall have the capability to recommend relevant posts to users.
+- [x] 59. The system shall have the capability to recommend relevant posts to users.
 
 - [] 60. The system shall also recommend relevant spaces to users based on their user profiles.
 
