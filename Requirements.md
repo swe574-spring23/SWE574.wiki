@@ -40,6 +40,14 @@ D- Scenarios
 - What do you think about the policy requirements for spaces?
 - What do you think about the requirements for admins and moderators?
 - How do you think users should manage their own space membership and roles?
+- How often do you find yourself wanting to comment on specific parts of a post or an image, rather than the entire content?
+- What are your thoughts on the text annotation feature, which allows you to select specific segments of text and add your comments?
+- Would you find it helpful to highlight a certain portion of an image and make specific comments on it?
+- What kind of controls or options would you like to have when making annotations, both text and image-based?
+- What are your thoughts on how annotations are displayed to other users in the space?
+- How often do you find yourself using tags to categorize or search for content within a space?
+- What are your thoughts on the visibility of semantic tags? Do you feel they should be prominently displayed, or kept more subtle?
+- How would you feel about a feature that allows you to filter or sort posts based on semantic tags?
 
 ## C- Requirements
 
