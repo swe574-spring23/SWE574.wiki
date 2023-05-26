@@ -55,27 +55,27 @@ D- Scenarios
 
 #### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
-1.  Annotations shall be attached to a target, which is the resource or piece of content. 
+- [x] 1.  Annotations shall be attached to a target, which is the resource or piece of content. 
 
-2.  Annotation target can be any web resource, such as a webpage, image, or video.
+- [x] 2.  Annotation target can be any image or text.
 
-3.  Annotation target shall be well-defined and easily identifiable.
+- [x]3.  Annotation target shall have source information.
 
-4.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
+- [x] 4.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
 
-5.  Annotation body can be any type of data, such as text, images, or audio.
+- [x] 5.  Annotation body shall contain text annotations.
 
-6.  Annotation body shall be clear, concise, and relevant to the target.
+- [x]6.  Annotation body shall be clear, concise, and relevant to the target.
 
-7.  Annotations may have a selector, which is a way of specifying a portion of the target that the annotation applies to. 
+- [x] 7.  Annotations shall contain selector information.
 
-8.  Annotation selectors can be used to identify a specific section of a webpage, a particular line of text, or a specific region of an image.
+- [x] 8.  Annotation selectors shall be used to identify a specific section of a post description, or a specific region of the post image.
 
-9.  Annotation shall follow a standard format of JSON-LD to ensure compatibility and interoperability with various web platforms.
+- [x] 9.  Annotation shall follow Web Annotation Data Model format.
 
-10.  Annotations shall have a motivation, which is the reason for creating the annotation. 
+- [x] 10.  Annotations shall contain FragmentTypeSelector for image annotations.
 
-11.  Annotations may have an agent, which is the person or software that created the annotation. As such;
+- [x] 11.  Annotations shall contain creator information.
 
 12.  Users shall be able to highlight a text.
 
