@@ -59,13 +59,13 @@ D- Scenarios
 
 - [x] 2.  Annotations shall have target information that will show the relationship between an annotation and its target.
 
-- [x]3.  Annotation target shall have source information.
+- [x] 3.  Annotation target shall have source information.
 
 - [x] 4.  Annotations shall have a body, that will show the relationship between an Annotation and its Body.
 
 - [x] 5.  Annotation body shall contain text annotations.
 
-- [x]6.  Annotation selectors shall be used to identify a specific section of a post description, or a specific region of the post image.
+- [x] 6.  Annotation selectors shall be used to identify a specific section of a post description, or a specific region of the post image.
 
 - [x] 7.  Annotations shall contain FragmentSelector for image annotations.
 
@@ -117,7 +117,7 @@ D- Scenarios
 
 - [x] 28.  Users should be able to view a list of spaces they have joined.
 
-- [] 29.  Users should be able to view a list of recommended spaces based on their interests and activity.
+- [x] 29.  Users should be able to view a list of recommended spaces based on their activity.
 
 - [x] 30.  Users should be able to search for spaces by keywords.
 
@@ -125,100 +125,88 @@ D- Scenarios
 
 - [x] 32.  Users should be able to view a list of all the spaces.
 
-- [ ] 33.  Users should be able to view their own space membership status and roles (i.e. member or moderator).
+- [x] 33.  Users should be able to leave spaces.
 
-- [x] 34.  Users should be able to leave spaces.
-
-35.  Users should be able to report inappropriate content or behavior within a space to moderators.
 
 
 #### Space Policy Requirements
 
-- [x] 36. Spaces should have a name and description.
+- [x] 34. Spaces should have a name and description.
 
-- [x] 37. Spaces should have a list of moderators who can manage the space and its members.
+- [x] 35. Spaces should have a list of moderators who can manage the space and its members.
 
-- [x] 38. Spaces should have a list of members who have joined the space.
+- [x] 36. Spaces should have a list of members who have joined the space.
 
-- [x] 39. Spaces should have a list of posts made by members.
+- [x] 37. Spaces should have a list of posts made by members.
 
-40. Spaces should have a list of recommended posts based on the interests of the members.
+- [x] 38. Spaces should let all the members to be able to post if the policy is set as "All members can post".
 
-41. Spaces should have a list of recommended members based on their interests and activity.
+- [x] 39. The admin of the system reserves the right to remove spaces at any time.
 
-- [x] 42. Spaces should let all the members to be able to post if the policy is set as "All members can post".
+- [x] 40. The members or moderators of the space shall not be able to change the space name or description.
 
-- [] 43. The admin of the system reserves the right to remove spaces at any time.
+- [x] 41. Spaces should let only moderators and space owner to be able to post if the policy is set as "Only moderators can post".
 
-- [x] 44. The members or moderators of the space shall not be able to change the space name or description.
-
-- [x] 45. Spaces should let only moderators and space owner to be able to post if the policy is set as "Only moderators can post".
-
-- [x] 46. Spaces should let only the granted members to be able to post if the policy is set as "only granted members can post".
+- [x] 42. Spaces should let only the granted members to be able to post if the policy is set as "only granted members can post".
 
 #### Space Admin Requirements
 
-- [x] 47. Creator of the space directly recognized as owner.
+- [x] 43. Creator of the space directly recognized as owner.
 
-- [x] 48. Admins shall be able to define space policy.
+- [x] 44. Admins shall be able to define space policy.
 
-- [x] 49. Moderators should be able to remove posts that violate the space policy requirements.
+- [x] 45. Moderators should be able to remove posts that violate the space policy requirements.
 
-- [x] 50. Moderators should be able to remove members who violate the space policy requirements.
+- [x] 46. Moderators should be able to remove members who violate the space policy requirements.
 
-- [x] 51. Admins should be able to promote members to moderator status.
+- [x] 47. Admins should be able to promote members to moderator status.
 
-- [x] 52. Admins should be able to remove moderators from the space.
+- [x] 48. Admins should be able to remove moderators from the space.
 
-- [x] 53. Admins should be able to change the space policy for posting rights.
+- [x] 49. Admins should be able to change the space policy for posting rights.
 
-- [x] 54. Admins and moderators should be able to grant posting rights to members.
+- [x] 50. Admins and moderators should be able to grant posting rights to members.
 
-- [x] 55. Admins and moderators should be able to remove posting rights from granted members.
+- [x] 51. Admins and moderators should be able to remove posting rights from granted members.
 
 
 
 #### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-56. Users shall be able to get recommendations.
+52. Users shall be able to get recommendations.
 
-57. Users shall be able to get a badge based on predefined accomplishments. 
+- [x] 53. Users shall be able to get a badge based on predefined accomplishments. 
 
 #### [Search](https://github.com/swe574-spring23/SWE574/wiki/Mockups#search)
 
-- [x] 58. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
+- [x] 54. The system should give users the ability to search for content using keywords related to posts, spaces, post tags and annotations.
 
-- [x] 59. The system shall have the capability to recommend relevant posts to users.
+- [x] 55. The system shall have the capability to recommend relevant posts to users.
 
-- [] 60. The system shall also recommend relevant spaces to users based on their user profiles.
+- [x] 56. The system shall also recommend relevant spaces to users based on their user profiles.
 
 #### [Badges](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-61. Users shall be able to earn a badge.
+- [x] 57. Users shall be able to earn a badge.
 
-62. Users shall be able to earn different types of badges.
+- [x] 58. Users shall be able to earn different types of badges.
 
-63. Users shall be able to learn the criteria required to earn a badge.
+- [x] 59. Users shall be able to see the earned badges on user profiles.
 
-64. Users shall be able to see the earned badges on user profiles.
+- [x] 60. The badges shall have a name.
 
-65. The badges shall have a meaningful name.
+- [x] 61. The badges shall have an image.
 
-66. The badges shall have a description.
-
-67. The badges shall have an image.
-
-68. The system shall notify the user when a badge is earned.
 
 ### b- Non-Functional Requirements
 #### Usability & Performance
-- [x] 69.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
-- [x] 70.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
-- [x] 71.	The website must have at least  95% uptime.
-- [x] 72.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
+- [x] 62.	All pages on the website shall be loaded within 5 seconds for at least %99 of the users.
+- [x] 63.	The website shall have the capacity for at least 5.000 logged-in users at any given time.
+- [x] 64.	The website must have at least  95% uptime.
+- [x] 65.	The application must be scalable enough to support 100.000 visits at the same time while maintaining its optimum performance.
 #### Security
-- [x] 73.	The password information shall never be visible at any page of the website.
-- [x] 74.	The username and password records shall not be viewed or updated by unauthorised users.
+- [x] 66.	The password information shall never be visible at any page of the website.
+- [x] 67.	The username and password records shall not be viewed or updated by unauthorised users.
 
 
 ## D . User Scenario
