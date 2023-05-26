@@ -55,43 +55,45 @@ D- Scenarios
 
 #### [Annotations](https://github.com/swe574-spring23/SWE574/wiki/Mockups#annotations)
 
-- [x] 1.  Annotations shall be attached to a target, which is the resource or piece of content. 
+- [x] 1.  Annotations shall have id information that shows the identity of the annotation.
 
-- [x] 2.  Annotation target can be any image or text.
+- [x] 2.  Annotations shall have target information that will show the relationship between an annotation and its target.
 
 - [x]3.  Annotation target shall have source information.
 
-- [x] 4.  Annotations shall have a body, which is the content of the annotation or information being added to the target.
+- [x] 4.  Annotations shall have a body, that will show the relationship between an Annotation and its Body.
 
 - [x] 5.  Annotation body shall contain text annotations.
 
-- [x]6.  Annotation body shall be clear, concise, and relevant to the target.
+- [x]6.  Annotation selectors shall be used to identify a specific section of a post description, or a specific region of the post image.
 
-- [x] 7.  Annotations shall contain selector information.
+- [x] 7.  Annotations shall contain FragmentSelector for image annotations.
 
-- [x] 8.  Annotation selectors shall be used to identify a specific section of a post description, or a specific region of the post image.
+- [x] 8.  Annotations shall contain TextPositionSelector for text annotations.
 
 - [x] 9.  Annotation shall follow Web Annotation Data Model format.
 
-- [x] 10.  Annotations shall contain FragmentTypeSelector for image annotations.
+- [x] 10.  FragmentSelector shall contain width, height and position values of the selected image area.
 
 - [x] 11.  Annotations shall contain creator information.
 
-12.  Users shall be able to highlight a text.
+- [x] 12.  Users shall be able to select a text and annotate the related text.
 
-13.  Users shall be able to annotate a text.
+- [x] 13.  Users shall be able to select a part of an image and annotate the related image area.
 
-14.  Users shall be able to make comment on another users' annotation.
+- [x] 14. Users shall be able see the annotations of other users in text annotations.
 
-15.  Users shall be able to share annotations.
+- [x] 15. Users shall be able see the annotations of other users in image annotations.
 
-16.  Users shall be able to edit annotations they create.
+- [x] 16. Annotations should be highlighted on the description part of the post details.
 
-17.  Users shall be able to delete annotations they create.
+- [x] 17. Image annotations shall be given in rectangle areas with the annotation text information included. 
 
-18.  Users shall be able to edit comments under annotations they create.
+#### Bookmarks
 
-19.  Users shall be able to delete comments under annotations they create.
+- [x] 18. Users shall be able to bookmark the posts they want.
+
+- [x] 19. Users shall be able to see the bookmarked posts as a list.
 
 #### Semantic Tag
 
