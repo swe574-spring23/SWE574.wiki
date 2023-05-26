@@ -97,11 +97,11 @@ D- Scenarios
 
 #### Semantic Tag
 
-20. Users shall be able to post new links by creating either descriptive or informative tags.
+- [x] 20. Users shall be able to create new posts by using descriptive tags.
 
-21. Semantic tags shall use schema markup language of JSON-LD to make easier for other applications to understand the meaning and purpose of the information.
+- [x] 21. Users shall be able to create new posts by using informative tags.
 
-22 . System shall use appropriate semantic tags to offer consistency throughout the project.
+- [x] 22. Users shall be view the descriptive and informative tags of the posts in post lists and post detail pages.
 
 #### [Spaces](https://github.com/swe574-spring23/SWE574/wiki/Mockups#spaces)
 
