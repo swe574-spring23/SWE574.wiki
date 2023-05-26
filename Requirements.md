@@ -218,4 +218,9 @@ Sarah is a social media enthusiast who loves to connect with people and share he
 
 After logging into the application, Sarah navigates to the Space Feature and begins searching for spaces that match her interests. She types in keywords related to her hobbies and areas of expertise and is presented with a list of spaces that meet her criteria. She selects a few spaces that catch her eye and joins them with a single click.
 
-As Sarah explores the spaces she has joined, she discovers a vibrant community of like-minded individuals who share her passion for various topics. She enjoys reading the posts made by other members and decides to create a few posts of her own to share her thoughts and opinions. Annotation part to be added.
+As Sarah explores the spaces she has joined, she discovers a vibrant community of like-minded individuals who share her passion for various topics. She enjoys reading the posts made by other members and decides to create a few posts of her own to share her thoughts and opinions. 
+
+
+One day, she reads a post about a new book. She decides to add her thoughts directly on specific segments using the text annotation feature. She highlights a paragraph, adds her comments, and saves it. Her insights immediately spark further discussions among space members.
+
+Later, Sarah stumbles upon an interesting infographic within a post. She decides to utilize the image annotation feature. She selects a portion of the image, adds her observations, and saves the annotation. This allows her to focus the discussion on specific parts of the image. Through these features, Sarah enjoys engaging, nuanced conversations within her chosen spaces.
