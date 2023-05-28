@@ -173,7 +173,7 @@ D- Scenarios
 
 #### [My Account](https://github.com/swe574-spring23/SWE574/wiki/Mockups#my-account)
 
-52. Users shall be able to get recommendations.
+- [x] 52. Users shall be able to get recommendations.
 
 - [x] 53. Users shall be able to get a badge based on predefined accomplishments. 
 
